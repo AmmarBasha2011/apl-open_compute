@@ -1,0 +1,20 @@
+{
+  "name": "open_compute",
+  "package": "open-compute",
+  "version": "1.0.0",
+  "title": "مكتبة open_compute للغة APL",
+  "description": "مكتبة open_compute للغة APL. كلمات عربية للغة APL تلف حزمة open_compute.",
+  "entry": "open_compute_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "open-compute"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "open_compute"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-open_compute"
+}
