@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة open_compute للغة APL
 
 مكتبة open_compute للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `open_compute`.
